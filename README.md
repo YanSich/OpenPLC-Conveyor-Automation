@@ -15,7 +15,9 @@ The objective was not simply to create a functioning controller, but to understa
 ## Safety Disclaimer
 This project is intended exclusively for educational purposes and software-based industrial automation simulation.
 The controller has not been validated against physical industrial equipment, assessed for compliance with industrial safety standards, or certified for safety-critical applications.
+
 DO NOT deploy this controller in production environments or use it to operate physical machinery without independent engineering review, appropriate safety mechanisms, risk assessment, and comprehensive validation.
+
 The software is provided without warranty, subject to the terms of the MIT License.
 
 ## Development Transparency - AI 
