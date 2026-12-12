@@ -13,14 +13,14 @@ Starting with a basic Start/Stop controller, I progressively expanded the system
 The objective was not simply to create a functioning controller, but to understand its underlying logic, investigate unexpected behavior, and validate its operation through structured testing.
 
 ## Safety Disclaimer
-
 This project is intended exclusively for educational purposes and software-based industrial automation simulation.
-
 The controller has not been validated against physical industrial equipment, assessed for compliance with industrial safety standards, or certified for safety-critical applications.
-
-Do not deploy this controller in production environments or use it to operate physical machinery without independent engineering review, appropriate safety mechanisms, risk assessment, and comprehensive validation.
-
+DO NOT deploy this controller in production environments or use it to operate physical machinery without independent engineering review, appropriate safety mechanisms, risk assessment, and comprehensive validation.
 The software is provided without warranty, subject to the terms of the MIT License.
+
+## Development Transparency - AI 
+This project was completed as a hands-on learning exercise with AI assisted technical guidance, design discussions, and documentation.
+Implementation, environment configuration, testing, and practical troubleshooting were performed by me.
 
 ## Key Features
 
@@ -158,12 +158,6 @@ This project was developed as an educational industrial automation simulation.
 No physical conveyor belt, motor, industrial sensors, or safety-rated hardware were connected. The motor output represents a simulated control command rather than verified physical motor operation.
 
 The controller is not safety-certified and is not intended for deployment in production industrial environments.
-
-## Development Transparency
-
-This project was completed as a hands-on learning exercise with AI-assisted technical guidance, design discussions, and documentation.
-
-Implementation, environment configuration, testing, and practical troubleshooting were performed by me.
 
 ---
 
