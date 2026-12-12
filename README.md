@@ -22,6 +22,7 @@ The software is provided without warranty, subject to the terms of the MIT Licen
 
 ## Development Transparency - AI 
 This project was completed as a hands-on learning exercise with AI assisted technical guidance, design discussions, and documentation.
+
 Implementation, environment configuration, testing, and practical troubleshooting were performed by me.
 
 ## Key Features
