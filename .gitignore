@@ -1,0 +1,12 @@
+# Generated OpenPLC compilation artifacts
+build/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Environment files
+.env
+.env.*
