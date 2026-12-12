@@ -117,7 +117,7 @@ If the application encounters a Chromium sandbox initialization error, refer to 
 Clone the repository using its GitHub HTTPS clone URL:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/YanSich/OpenPLC-Conveyor-Automation.git
 cd OpenPLC-Conveyor-Automation
 ```
 
